@@ -1,0 +1,98 @@
+ @font-face {
+      font-family: "Poppins";
+      src: url("fonts/Poppins-Regular.ttf") format("truetype");
+    }
+    @font-face {
+      font-family: "Merriweather";
+      src: url("fonts/Merriweather-Regular.ttf") format("truetype");
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(to bottom, #000010, #1a1a40, #000);
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.85);
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+      font-family: "Merriweather", serif;
+      color: #ffd700;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      font-family: "Poppins", sans-serif;
+    }
+    nav a:hover {
+      color: #ffd700;
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #ffd700;
+      margin-bottom: 15px;
+      font-family: "Merriweather", serif;
+    }
+
+    .planet {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+      transition: 0.3s;
+    }
+    .planet:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.9);
+      margin-top: 40px;
+      color: #aaa;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+      nav a {
+        margin: 5px;
+        display: inline-block;
+      }
+      section {
+        padding: 20px 15px;
+      }
+    }
